@@ -47,7 +47,7 @@ One command, five Opus agents — a fully automated, full-stack AI dev team for 
 </td>
 <td width="50%" valign="top">
 
-### [claude-code-parallel-lanes](https://github.com/XingCEO/claude-code-parallel-lanes)
+### [claude-code-parallel-lanes](claude-code-parallel-lanes)
 How I ran nine Claude Code agents on one 3D game without them stepping on each other. Ownership tables, contract files, a requests log, and what broke.
 
 `Claude Code` `Playbook`
