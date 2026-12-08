@@ -8,7 +8,7 @@
 <div align="center">
 
 <a href="mailto:xingzong.tw@gmail.com"><img src="https://img.shields.io/badge/Email-1f6feb?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/ceo-xing-457667372/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/chi-yu-chen-457667372/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://solo.to/xmaswu._.0112"><img src="https://img.shields.io/badge/Links-0d1117?style=for-the-badge&logo=linktree&logoColor=white" /></a>
 
 </div>
@@ -97,7 +97,7 @@ EMT-1 review pages I made while studying for my own certification.
 ## 🚑 Outside the editor
 
 EMT-1 · AHA BLS · BTLS · CPR + AED · Red Cross 16-hour first aid
-15 Anthropic AI Fluency certificates, including the full Claude Code series
+15 Anthropic courses on Claude Code, MCP and agents
 
 I build clinical tools because I've been trained to use the real thing.
 
